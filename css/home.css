@@ -1,0 +1,273 @@
+@font-face {
+  font-family: "estedad";
+  src: url("/fonts/Estedad-Bold.ttf");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "estedad";
+}
+
+html, body {
+  height: 100%;
+  direction: rtl;
+}
+
+body {
+  background-color: #1D1616;
+}
+
+/* ===== HEADER ===== */
+.header {
+  min-height: 100vh;
+  background-color: #1D1616;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== NAV ===== */
+.nav--ul {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 12px;
+  transform: translateY(-100%);
+  transition: transform 0.7s cubic-bezier(.16,.84,.44,1);
+}
+
+.nav--ul.active {
+  transform: translateY(0);
+}
+
+.nav--ul li {
+  list-style: none;
+}
+
+.nav--ul a {
+  color: #E2DFD0;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav--ul a:hover {
+  color: #778873;
+}
+
+/* ===== CONTENT ===== */
+.header-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-align: center;
+}
+
+
+/* ===== IMAGE ===== */
+.mojasameh-img {
+  width: 220px;
+  transform: translateY(-50px);
+  opacity: 0;
+  transition: 1s cubic-bezier(.16,.84,.44,1);
+}
+
+.mojasameh-img.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* ===== TEXT ===== */
+#cyrusnet--h1 {
+  font-size: 50px;
+  color: #E2DFD0;
+  transform: translateY(-40px);
+  opacity: 0;
+  transition: 0.7s cubic-bezier(.16,.84,.44,1);
+}
+
+#cyrusnet--h1.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.slogan {
+  font-size: 18px;
+  color: #E2DFD0;
+  margin-top: 10px;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: 0.7s cubic-bezier(.16,.84,.44,1);
+}
+
+.slogan.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== BUTTON ===== */
+.moshavereh-btn {
+  margin-top: 20px;
+ font-size: 10px;
+  background-color: #1D1616;
+  color: #E2DFD0;
+  border: 1px solid #E2DFD0;
+  border-radius: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: 0.4s ease;
+}
+
+.moshavereh-btn.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.moshavereh-btn:hover {
+  box-shadow: 0 0 8px #E2DFD0;
+}
+.navbar a{
+  font-size: 8px;
+}
+main h1{
+align-self: center;
+justify-self: center;
+}
+.section-1{
+  width: 100%;
+}
+
+main{
+  width: 100%;
+  background-color: #E2DFD0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.section-1{
+margin-top: 50px;
+}
+.section-1-p{
+text-align: right;
+}
+.section-1-h3{
+  text-align: right;
+}
+.section-1-p2{
+  text-align: right;
+}
+.khadamat-containar section {
+  text-align: right;
+  padding: 5px;
+width: 25%;
+border: 1px solid black;
+border-radius: 5px;
+}
+.khadamat-containar  img{
+  display: flex;
+align-self: center;
+justify-self: center;
+}
+.khadamat-containar {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.line {
+  margin: 5px;
+  width: 100%;
+  height: 1px;
+  background: #778873;
+}
+ img {
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+ img:hover {
+  transform: scale(1.08);
+  filter: brightness(0.8);
+}
+.khadamat-containar p{
+  font-size: 12px;
+}
+.why-us-section{
+  display: grid;
+grid-template-columns: repeat(3,1fr);
+  grid-template-areas:
+  "title title title"
+  "young young young"
+  "roadmap dollar responsive"
+  "support abstract speed"  ;
+  gap:20px;
+  width: 100%;
+
+}
+.young { grid-area: young; 
+grid-column: 2/3;}
+.roadmap { grid-area: roadmap; }
+.dollar { grid-area: dollar; }
+.responsive { grid-area: responsive; }
+.support { grid-area: support; }
+.abstract { grid-area: abstract; }
+.speed { grid-area: speed; }
+.title{grid-area: title;
+grid-column: 1/5;
+width: 100%;
+margin-top: 10px;
+background-color: #1D1616;
+color: #E2DFD0;
+font-size: 25px;
+}
+.why-us-section img{
+  width: 50px;
+}
+.roadmap-section{
+  display: flex;
+  background-color: #1D1616;
+  color: #E2DFD0;
+  margin-top:50px;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+
+}
+.roadmap-line{
+width: 1px;
+height: 40px;
+background-color: #778873;
+align-self: center;
+}
+.home-footer{
+  background-color: #E2DFD0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+margin-top: 20px;
+}
+.form-h3{
+  margin-top: 30px;
+
+}
+.home-footer span{
+  font-size: 10px;
+}
+.home-footer input{
+  border: 1px solid #778873;
+  border-radius: 3px;
+}
+.home-footer button{
+  margin-top: 3px;
+  background-color: #1D1616;
+  color: #E2DFD0;
+  width: 50px;
+box-shadow: none;
+
+}
